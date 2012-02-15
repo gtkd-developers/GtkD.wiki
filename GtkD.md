@@ -13,12 +13,13 @@ what is new on GtkD:
 * wraps GTK+ 2.22.x API
 * Supports GtkBuildable.
 
-## Latest Release: 1.5.1 (2011-08-27)
+**Latest Release:** 1.5.1 (2011-08-27)
+
 The sixth release of GtkD for DMD 1.0/2.0 is now available: gtkD-1.5.1.zip
 GtkD 1.5.1 works with both Phobos and Tango, and works with both D 1.0 and D 2.0.
 
-## Linux Users: be sure to have the latest GTK+ libraries installed!
+**Linux Users:** be sure to have the latest GTK+ libraries installed!
 
-## Windows Users: please use one of the official GTK+ installers: version 2.22.
+**Windows Users:** please use one of the official GTK+ installers: version 2.22.
 
-## Mac OS X Users: use the new OS X native GTK+ installer (beta) from gtk-osx.sourceforge.net/. See also Mac OS X Notes. 
+**Mac OS X Users:** use the new OS X native GTK+ installer (beta) from gtk-osx.sourceforge.net/. See also Mac OS X Notes. 
