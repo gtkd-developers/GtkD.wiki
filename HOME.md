@@ -20,6 +20,12 @@ GtkD 1.5.1 works with both Phobos and Tango, and works with both D 1.0 and D 2.0
 
 **Linux Users:** be sure to have the latest GTK+ libraries installed!
 
+Since Fedora 17 GtkD is in official repo, so do:
+
+```bash
+# yum install gtkd
+```
+
 **Windows Users:** please use one of the official GTK+ installers: [version 2.22](http://sourceforge.net/projects/gtk-win/files/GTK%2B%20Runtime%20Environment/).
 
 **Mac OS X Users:** use the new OS X native GTK+ installer (beta) from [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
