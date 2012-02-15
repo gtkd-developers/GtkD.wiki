@@ -1,39 +1,41 @@
-# Welcome to GtkD
+## Welcome to GtkD
 
-GtkD is a D binding and OO wrapper of GTK+ and is released on the LGPL license.
+__GtkD__ is object oriented D library which is binding of
+[GTK+](http://www.gtk.org/)
+library which is highly usable, rich and cross-platform Graphical User Interface(GUI). Project is released under the LGPL license.
 
-GTK+ is a highly usable, feature rich toolkit for creating graphical user interfaces which boasts cross platform compatibility and an easy to use API.
+## Features
+ - **Works with Phobos and Tango**
+ - **Works with D 1.0 and D 2.0**
+ - 64 bits support
+ - Wraps GTK+ 2.22.x API
+ - Supports GtkBuildable.
 
-## GtkD 1.5.1 is out! Download it now!
+### Latest Release is 1.5.1 (2011-08-27)
 
-what is new on GtkD:
-* works with Phobos and Tango
-* works with D 1.0 and D 2.0
-* 64 bits support
-* wraps GTK+ 2.22.x API
-* Supports GtkBuildable.
+The sixth release of GtkD for DMD1/DMD2 is now available: 
+  [gtkD-1.5.1.zip](https://github.com/downloads/gtkd-developers/GtkD/gtkD-1.5.1.zip)
 
-**Latest Release:** 1.5.1 (2011-08-27)
+## Installation
+> __Linux Users__: be sure to have the latest GTK+ libraries installed!
 
-The sixth release of GtkD for DMD 1.0/2.0 is now available: [gtkD-1.5.1.zip](https://github.com/downloads/gtkd-developers/GtkD/gtkD-1.5.1.zip)
-GtkD 1.5.1 works with both Phobos and Tango, and works with both D 1.0 and D 2.0.
+ - ### Debian:
+   
+    * Dev: [libgtkd-dev_1.5.1+svn909-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-dev_1.5.1+svn909-0_all.deb) (9.4 MB) 
 
-**Linux Users:** be sure to have the latest GTK+ libraries installed!
+    * Doc: [libgtkd-doc_1.5.1+svn909-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-doc_1.5.1+svn909-0_all.deb) (4.7 MB)
 
-* Debian:
+ - ### Fedora:
+   Since [Fedora](http://fedoraproject.org/) 17 GtkD is in official repo, all you have to do is:
+    
+    ```bash
+yum install gtkd
+    ```
 
-[libgtkd-dev_1.5.1+svn909-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-dev_1.5.1+svn909-0_all.deb) (9.4 MB) 
+### Notes:
 
-[libgtkd-doc_1.5.1+svn909-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-doc_1.5.1+svn909-0_all.deb) (4.7 MB)
+> __Windows Users__: Please use one of the official GTK+ installers:
+ [version 2.22](http://sourceforge.net/projects/gtk-win/files/GTK%2B%20Runtime%20Environment/).
 
-* Fedora:
-
-Since [Fedora](http://fedoraproject.org/) 17 GtkD is in official repo, so do:
-
-```bash
-# yum install gtkd
-```
-
-**Windows Users:** please use one of the official GTK+ installers: [version 2.22](http://sourceforge.net/projects/gtk-win/files/GTK%2B%20Runtime%20Environment/).
-
-**Mac OS X Users:** use the new OS X native GTK+ installer (beta) from [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
+> __Mac OS X Users__: use the new OS X native GTK+ installer (beta) from 
+[gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
