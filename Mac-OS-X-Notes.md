@@ -17,7 +17,7 @@ That command will actually install gtkglext, and it's dependencies, which basica
 Many hours later, you should prepare gtkD to use X11 paths for the GTK+ libraries. This is done by uncommenting the version=darwinX11 in the gtkD toplevel dsss.conf file. You don't need that version switch on your own applications dsss.conf file. Also add srcgl to the defaulttargets in the toplevel dsss.conf. Now you proceed with building gtkD.
 ## Option 3: Installing a GTK+ X11 package
 
-1. Download and launch http://r.research.att.com/libs/GTK_2.18.5-X11.pkg
+1. Download and launch [GTK+ X11](http://r.research.att.com/libs/GTK_2.18.5-X11.pkg)
 2. Add /Library/Framework/GTK+.framework/Resources/bin to your PATH 
 
 Advantages:
@@ -32,7 +32,7 @@ Disadvantages:
 ## Building gtkD
 ### With DSSS
 
-For detailed instructions go to Building With DSSS. But for this document we'll just say that, in a terminal run
+For detailed instructions go to [Building With DSSS](http://www.dsource.org/projects/gtkd/wiki/BuildingWithDSSS). But for this document we'll just say that, in a terminal run
 
 ```
 dsss build && sudo dsss install
