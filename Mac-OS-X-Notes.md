@@ -32,17 +32,23 @@ Disadvantages:
 
 For detailed instructions go to Building With DSSS. But for this document we'll just say that, in a terminal run
 
+```
 dsss build && sudo dsss install
+```
 
 ### Using the Makefile
 
 In a terminal run
 
+```
 make -f GNUmakefile
+```
 
 To install system-wide
 
+```
 sudo make -f GNUmakefile install
+```
 
 And optionally add /usr/local/include/d/ to the search path of dmd.
 ## Testing the demos
