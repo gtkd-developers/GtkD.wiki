@@ -16,6 +16,19 @@ library which is highly usable, rich and cross-platform Graphical User Interface
 The sixth release of GtkD for DMD1/DMD2 is now available: 
   [gtkD-1.5.1.zip](https://github.com/downloads/gtkd-developers/GtkD/gtkD-1.5.1.zip)
 
+## Dependencies
+
+For use all GtkD feature you need to have below libraries:
+* atk
+* gtk2
+* gdk-pixbuf2
+* pango
+* mesa-libGL
+* mesa-libGLU
+* gtksourceview2
+* gstreamer
+* gstreamer-plugins-base
+
 ## Installation
 > __Linux Users__: be sure to have the latest GTK+ libraries installed!
 
