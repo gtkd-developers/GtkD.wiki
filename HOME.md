@@ -19,15 +19,16 @@ The sixth release of GtkD for DMD1/DMD2 is now available:
 ## Dependencies
 
 For use all GtkD feature you need to have below libraries:
-* atk
-* gtk2
-* gdk-pixbuf2
-* pango
-* mesa-libGL
-* mesa-libGLU
-* gtksourceview2
-* gstreamer
-* gstreamer-plugins-base
+
+- atk
+- gtk2
+- gdk-pixbuf2
+- pango
+- mesa-libGL
+- mesa-libGLU
+- gtksourceview2
+- gstreamer
+- gstreamer-plugins-base
 
 ## Installation
 > __Linux Users__: be sure to have the latest GTK+ libraries installed!
