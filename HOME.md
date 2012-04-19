@@ -35,9 +35,10 @@ For use all GtkD feature you need to have below libraries:
 
  - ### Debian:
    
-    * Dev: [libgtkd-dev_1.5.1+svn909-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-dev_1.5.1+svn909-0_all.deb) (9.4 MB) 
+    * Dev: [libgtkd-dev_1.5.1+svn949-0_i386.deb](http://gtkd-packages.googlecode.com/files/libgtkd-dev_1.5.1+svn949-0_i386.deb) (10.2 MB)
+    * Dev: [libgtkd-dev_1.5.1+svn949-0_amd64.deb](http://gtkd-packages.googlecode.com/files/libgtkd-dev_1.5.1+svn949-0_amd64.deb) (10.2 MB)
 
-    * Doc: [libgtkd-doc_1.5.1+svn909-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-doc_1.5.1+svn909-0_all.deb) (4.7 MB)
+    * Doc: [libgtkd-doc_1.5.1+svn949-0_all.deb](http://gtkd-packages.googlecode.com/files/libgtkd-doc_1.5.1+svn949-0_all.deb) (4.9 MB)
 
  - ### Fedora:
    Since [Fedora](http://fedoraproject.org/) 17 GtkD is in official repo, all you have to do is:
