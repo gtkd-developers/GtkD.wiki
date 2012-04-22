@@ -31,7 +31,7 @@ For use all GtkD feature you need to have below libraries:
 - gstreamer-plugins-base
 
 ## Installation
-> __Linux Users__: be sure to have the latest GTK+ libraries installed!
+> __Linux Users__: be sure to have the latest 2.x GTK+ libraries installed!
 
  - ### Debian:
    * Repository:
