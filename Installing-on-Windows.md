@@ -6,8 +6,7 @@
 
 3. Extract GtkD sources
 
-4. Create new file named `dgen.d` (anywhere) and build it.
-[Source](#Source)
+4. Create new file named `dgen.d` (anywhere) and build it. Source code can be found at end of this page.
 
 5. Copy compiled executable to `GtkDextractionDir/src` and open command line there
 
