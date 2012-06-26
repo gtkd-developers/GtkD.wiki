@@ -48,6 +48,10 @@ For use all GtkD feature you need to have below libraries:
     ```bash
 yum install gtkd
     ```
+ 
+ - ### Windows
+   [[Installing on Windows]]
+
 
 ### Notes:
 
