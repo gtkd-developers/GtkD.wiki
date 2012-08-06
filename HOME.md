@@ -33,7 +33,7 @@ For use all GtkD feature you need to have below libraries:
 ## Installation
 > __Linux Users__: be sure to have the latest 2.x GTK+ libraries installed!
 
- - ### Debian:
+ - ### Debian, Ubuntu, LinuxMint, etc:
    [APT Repository for D](https://code.google.com/p/d-apt/wiki/APT_Repository#APT_Repository_for_D)
 
  - ### Fedora:
