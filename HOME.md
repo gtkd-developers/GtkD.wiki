@@ -11,10 +11,15 @@ library which is highly usable, rich and cross-platform Graphical User Interface
  - Wraps GTK+ 2.22.x API
  - Supports GtkBuildable.
 
-### Latest Release is 1.5.1 (2011-08-27)
+### Latest Release is 2.0.0 (2012-09-09)
 
-The sixth release of GtkD for DMD1/DMD2 is now available: 
-  [gtkD-1.5.1.zip](https://github.com/downloads/gtkd-developers/GtkD/gtkD-1.5.1.zip)
+The seventh release of GtkD for DMD1/DMD2 is now available: 
+  [gtkD-2.0.zip](https://github.com/downloads/gtkd-developers/GtkD/GtkD-2.0.zip)
+
+## Gtk 3 vs. Gtk 2
+
+If you want to use Gtk+ 2.x you can use version 1 of GtkD:
+  [gtkD-1.6.zip](https://github.com/downloads/gtkd-developers/GtkD/GtkD-1.6.zip)
 
 ## Dependencies
 
@@ -24,14 +29,12 @@ For use all GtkD feature you need to have below libraries:
 - gtk2
 - gdk-pixbuf2
 - pango
-- mesa-libGL
-- mesa-libGLU
-- gtksourceview2
+- gtksourceview3
 - gstreamer
 - gstreamer-plugins-base
 
 ## Installation
-> __Linux Users__: be sure to have the latest 2.x GTK+ libraries installed!
+> __Linux Users__: be sure to have the latest 3.x GTK+ libraries installed!
 
  - ### Debian, Ubuntu, LinuxMint, etc:
    [APT Repository for D](https://code.google.com/p/d-apt/wiki/APT_Repository#APT_Repository_for_D)
@@ -49,8 +52,8 @@ yum install gtkd
 
 ### Notes:
 
-> __Windows Users__: Please use one of the official GTK+ installers:
- [version 2.22](http://sourceforge.net/projects/gtk-win/files/GTK%2B%20Runtime%20Environment/).
+> __Windows Users__: Please use a GTK+ installer:
+ [version 3.4](http://www.tarnyko.net/repo/GTK+-Runtime-3.4.2_(TARNYKO).exe).
 
 > __Mac OS X Users__: use the new OS X native GTK+ installer (beta) from 
 [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
