@@ -53,7 +53,7 @@ yum install gtkd
 ### Notes:
 
 > __Windows Users__: Please use a GTK+ installer:
- [version 3.4](http://www.tarnyko.net/repo/GTK+-Runtime-3.4.2_(TARNYKO).exe).
+ [version 3.4](http://www.tarnyko.net/repo/GTK+-Runtime-3.4.2_%28TARNYKO%29.exe).
 
 > __Mac OS X Users__: use the new OS X native GTK+ installer (beta) from 
 [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
