@@ -8,7 +8,7 @@ library which is highly usable, rich and cross-platform Graphical User Interface
  - **Works with Phobos and Tango**
  - **Works with D 1.0 and D 2.0**
  - 64 bits support
- - Wraps GTK+ 2.22.x API
+ - Wraps GTK+ 3.x API
  - Supports GtkBuildable.
 
 ### Latest Release is 2.0.0 (2012-09-09)
@@ -18,7 +18,7 @@ The seventh release of GtkD for DMD1/DMD2 is now available:
 
 ## Gtk 3 vs. Gtk 2
 
-If you want to use Gtk+ 2.x you can use version 1 of GtkD:
+The latest version linked above wraps Gtk3, if you need Gtk2 you can use the latest release from the Gtk2 branch. That is up to date with the last Gtk2 release, and will only receive bug fixes from now on:
   [gtkD-1.6.zip](https://github.com/downloads/gtkd-developers/GtkD/GtkD-1.6.zip)
 
 ## Dependencies
