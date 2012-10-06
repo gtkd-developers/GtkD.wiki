@@ -34,7 +34,7 @@
 # Source
 `dgen.d` source code:
 
-```D
+```d
 import std.stdio, std.path, std.file,
 	   std.process, std.string;
 
@@ -59,11 +59,11 @@ string listDFiles()
 
 void build(string dfiles)
 {
-    string f = format("-lib -ofGtkD %s", dfiles);
+    string f = format("-c -ofGtkD.o %s", dfiles);
 	std.file.write("build.rf", f);
 	system("dmd @build.rf");
+	system("lib -c GtkD.lib GtkD.o");
+	std.file.remove("GtkD.o");
 	std.file.remove("build.rf");
 }
-
-
 ```
