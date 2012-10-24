@@ -4,11 +4,11 @@
 
 2. Download GtkD sources from [here](https://github.com/gtkd-developers/GtkD/zipball/master)
 
-3. Extract GtkD sources
+3. Extract GtkD sources. Remove the file `GtkDextractionDir/src/build/GtkD.d`.
 
 4. Create new file named `dgen.d` (anywhere) and build it. Source code can be found at end of this page.
 
-5. Copy compiled executable to `GtkDextractionDir/src` and open command line there
+5. Copy compiled executable to `GtkDextractionDir/src` and open command line there.
 
 6. In command line, type:
 
