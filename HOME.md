@@ -37,7 +37,7 @@ For use all GtkD feature you need to have below libraries:
 > __Linux Users__: be sure to have the latest 3.x GTK+ libraries installed!
 
  - ### Debian, Ubuntu, LinuxMint, etc:
-   [APT Repository for D](https://code.google.com/p/d-apt/wiki/APT_Repository#APT_Repository_for_D)
+   [APT Repository for D](https://code.google.com/p/d-apt/wiki/APT_Repository#APT_repository_for_D)
 
  - ### Fedora:
    Since [Fedora](http://fedoraproject.org/) 17 GtkD is in official repo, all you have to do is:
