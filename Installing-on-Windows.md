@@ -1,16 +1,15 @@
 ## Building library
 
-1. Download newest GTK+ runtime installer from [here](http://www.tarnyko.net/repo/GTK+-Runtime-3.4.2_%28TARNYKO%29.exe)
+1. Download newest GTK+ runtime installer from [here](https://github.com/gtkd-developers/GtkD/downloads)
 
 2. Download GtkD sources from [here](https://github.com/gtkd-developers/GtkD/zipball/master)
 
-3. Extract GtkD sources. Remove the file `GtkDextractionDir\src\build\GtkD.d`.
+3. Create new file named `dgen.d` (anywhere) and build it. Source code can be found at end of this page.
+   (Build it with the -m64 flag if you want to build a 64 bits GtkD version.)
 
-4. Create new file named `dgen.d` (anywhere) and build it. Source code can be found at end of this page.
+4. Copy compiled executable to `GtkDextractionDir\src` and open command line there.
 
-5. Copy compiled executable to `GtkDextractionDir\src` and open command line there.
-
-6. In command line, type:
+5. In command line, type:
 
         dgen
 
