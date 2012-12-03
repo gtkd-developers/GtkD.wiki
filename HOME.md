@@ -5,11 +5,11 @@ __GtkD__ is object oriented D library which is binding of
 library which is highly usable, rich and cross-platform Graphical User Interface(GUI). Project is released under the LGPL license.
 
 ## Features
- - **Works with Phobos and Tango**
- - **Works with D 1.0 and D 2.0**
- - 64 bits support
+ - 64 bits Windows support
  - Wraps GTK+ 3.x API
- - Supports GtkBuildable.
+ - Open GL support is back.
+ - Works with Phobos and Tango
+ - Works with D 1.0 and D 2.0
 
 ### Latest Release is 2.1.0 (2012-12-03)
 
