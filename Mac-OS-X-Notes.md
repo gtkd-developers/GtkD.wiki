@@ -30,15 +30,6 @@ Disadvantages:
 2. the X11 windowing system is launched in parallel with your GtkD application (and, obviously, required). The Quartz backend doesn't require this. Note, however, that the GTK look and feel is pretty much the same in both cases. 
 
 ## Building gtkD
-### With DSSS
-
-For detailed instructions go to [Building With DSSS](http://www.dsource.org/projects/gtkd/wiki/BuildingWithDSSS). But for this document we'll just say that, in a terminal run
-
-```
-dsss build && sudo dsss install
-```
-
-### Using the Makefile
 
 In a terminal run
 
