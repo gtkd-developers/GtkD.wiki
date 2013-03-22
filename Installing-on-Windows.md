@@ -2,19 +2,18 @@
 
 1. Download newest GTK+ runtime installer from [here](https://github.com/gtkd-developers/GtkD/downloads)
 
-2. Make sure the **GTK_BASEPATH** environment variable is set to the path of Gtk-Runtime (e.g. `"C:\Program Files (x86)\Gtk-Runtime"`). **GTK_BASEPATH** might already be set to Gtk# Runtime, but that runtime is missing the needed DLLs for GtkD.
+2. Download GtkD sources from [here](https://github.com/gtkd-developers/GtkD/zipball/master)
 
-3. Download GtkD sources from [here](https://github.com/gtkd-developers/GtkD/zipball/master)
-
-4. Create new file named `dgen.d` (anywhere) and build it. Source code can be found at end of this page.
+3. Create new file named `dgen.d` (anywhere) and build it. Source code can be found at end of this page.
    (Build it with the -m64 flag if you want to build a 64 bits GtkD version.)
 
-5. Copy compiled executable to `GtkDextractionDir\src` and open command line there.
+4. Copy compiled executable to `GtkDextractionDir\src` and open command line there.
 
-6. In command line, type:
+5. In command line, type:
 
         dgen
 
+6. If you have DLL loading problems make sure the **GTK_BASEPATH** environment variable is either unset, or set to the path of Gtk-Runtime (e.g. `"C:\Program Files (x86)\Gtk-Runtime"`). **GTK_BASEPATH** might already be set to Gtk# Runtime, but that runtime is missing the needed DLLs for GtkD.
 
 # Installing library
 
@@ -29,7 +28,6 @@
 4. Copy `GtkDExtractionDir\src` to `dmddir\src`
 
 5. Copy `GtkD.lib` to `dmddir\windows\lib`
-
 
 
 # Source
