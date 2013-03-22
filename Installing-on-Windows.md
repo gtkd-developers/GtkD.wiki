@@ -50,7 +50,7 @@ string listDFiles()
     auto entries = dirEntries(".", SpanMode.breadth);
 	
     foreach(DirEntry entry; entries) {
-        if(entry.isDir == false && entry.name.extension == ".d") {
+        if(entry.isDir == false && entry.name.extension == ".d" && entry.name.baseName != "dgen.d") {
             files ~= entry.name[2..$] ~ " ";
         }
     }
