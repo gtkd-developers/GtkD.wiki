@@ -22,7 +22,7 @@ The latest version linked above wraps Gtk3, if you need Gtk2 you can use the lat
 
 ## Dependencies
 
-For use all GtkD feature you need to have below libraries:
+For use all GtkD feature you need to have the following libraries:
 
 - atk
 - gtk3
@@ -38,6 +38,8 @@ For use all GtkD feature you need to have below libraries:
 
  - ### Debian, Ubuntu, LinuxMint, etc:
    [APT repository for D](https://code.google.com/p/d-apt/wiki/APT_Repository#APT_repository_for_D)
+
+   [[Manually setting up a GDC tool chain on Debian Testing]]
 
  - ### Fedora:
    Since [Fedora](http://fedoraproject.org/) 17 GtkD is in official repo, all you have to do is:
