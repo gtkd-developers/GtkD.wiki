@@ -74,7 +74,7 @@ If you did not modify the corresponding part of the make file, you will need to 
 1. Try the program TestWindow:
 ```bash
 cd /home/username/gtkd/gtkd-220
-./TestWindow
+./TestWindow &
 ```
 2. Try compiling a demo program. For example:
 ```bash
@@ -82,6 +82,6 @@ cd /home/username/gtkd/gtkd-220/demos/cairo/cairoclock
 gdc -02 -c main.d `pkg-config --cflags gtkd-2` -o main.o
 gdc -02 -c clock.d `pkg-config --cflags gtkd-2` -o clock.o
 gdc -o cairoclock clock.o main.o `pkg-config --libs gtkd-2`
-./cairoclock
+./cairoclock &
 ```
 (If you opened up a brand new terminal window, don't forget to do `. /home/username/gtkd/set_variables` first. Of course, if you opted not to create a symbolic link to `gdc-4.8`, use the latter instead.)
