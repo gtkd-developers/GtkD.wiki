@@ -6,7 +6,7 @@ The following packages should be installed.
 * libgtk-3-dev (version 3.8.2-3)
 * gdc-4.8 (version 4.8.1-2)
 
-These packages should pull in the necessary dependencies. Of course, Make and other essential elements of a development tool chain should be installed.
+It is sufficient to install the latest versions from Debian Testing. These packages should pull in the necessary dependencies. Of course, Make and other essential elements of a development tool chain should be installed.
 
 ### Setting up the install location.
 1. If necessary, create the folder where you want to install GtkD. For example, if you want it to be available system-wide, create `/opt/gtkd`; if you want it to be in your local user space, use `/home/username/gtkd`. (This tutorial will assume `/home/username/gtkd` throughout. Of course, the word "username" should be changed appropriately.)
