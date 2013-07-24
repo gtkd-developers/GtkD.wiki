@@ -46,6 +46,8 @@ mkdir /home/username/gtkd/gtkd-220
 cd /home/username/gtkd/gtkd-220
 unzip /home/username/Downloads/GtkD-2.2.0.zip
 ```
+(Of course, `/home/username/Downloads` represents whatever directory you downloaded the ZIP file to.)
+
 2. Modify the make file (`GNUmakefile` in `/home/username/gtkd/gtkd-220`) in a text editor. You will need to change the line `prefix=/usr/local` to reflect the installation directory. (For our purposes, change it to `prefix=/home/username/gtkd`.) If necessary, modify the line `DC=gdc` to `DC=gdc-4.8`. (This last step is **not** necessary if you made the symbolic link `gdc` above.)
 
 3. There appears to be a bug in one of the pkg-config files produced by GtkD 2.2.0. Search for the line `gtkd-$(MAJOR).pc:`. The next line that begins `echo Libs:` should be replaced with
