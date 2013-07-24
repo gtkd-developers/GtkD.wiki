@@ -1,5 +1,5 @@
 ### Introduction
-This how-to gives step-by-step instructions for setting up GtkD manually on a Debian Testing system. (As of this writing, July 24, 2013, the latest release is Debian Jessie, and version of Gtk used is 3.8.2.) It should be applicable, _servatis servandis_, to all GNU/Linux and Unix-like systems.
+This how-to gives step-by-step instructions for setting up GtkD manually on a Debian Testing system. (As of this writing, July 24, 2013, the latest release is Debian Jessie, and the version of Gtk used is 3.8.2.) It should be applicable, _servatis servandis_, to all GNU/Linux and Unix-like systems.
 
 ### Packages to be installed.
 The following packages should be installed.
