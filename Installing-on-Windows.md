@@ -19,3 +19,29 @@
 4. Copy `GtkDExtractionDir\src` to `dmddir\src`
 
 5. Copy `GtkD.lib` to `dmddir\windows\lib`
+
+# Testing Installation
+
+1. Create a new blank file named `hello.d`.
+
+2. Copy the source code into it.
+
+        import gtk.MainWindow;
+        import gtk.Label;
+        import gtk.Main;
+        
+        void main(string[] args)
+        {
+            Main.init(args);
+            MainWindow win = new MainWindow("Hello World");
+            win.setDefaultSize(200, 100);
+            win.add(new Label("Hello World"));
+            win.showAll();
+            Main.run();
+        }
+
+3. Compile and link
+
+        dmd hello.d -L+gtkd.lib
+
+4. If it built successfully, it shouldn't print any output. You can now run `hello.exe` to see the program.
