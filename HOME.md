@@ -12,7 +12,7 @@ library which is highly usable, rich and cross-platform Graphical User Interface
 
 ### Latest Release is 2.3.0 (2013-10-06)
 
-The ninth release of GtkD for DMD1/DMD2 is now available: 
+The tenth release of GtkD for DMD1/DMD2 is now available: 
   [gtkD-2.3.0.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-2.3.0.zip)
 
 ## Gtk 3 vs. Gtk 2
