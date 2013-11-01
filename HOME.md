@@ -55,7 +55,7 @@ yum install gtkd
 ### Notes:
 
 > __Windows Users__: Please use a GTK+ installer:
- [version 3.8 (32 bits)](https://gtkd-packages.googlecode.com/files/gtk3-runtime_3.8.1_32-bit.exe) or  [version 3.8 (64 bits)](https://gtkd-packages.googlecode.com/files/gtk3-runtime_3.8.1_64-bit.exe).
+ [version 3.8 (32 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.8.1_32-bit.exe) or  [version 3.8 (64 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.8.1_64-bit.exe).
 
 > __Mac OS X Users__: use the new OS X native GTK+ installer (beta) from 
 [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
