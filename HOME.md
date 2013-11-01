@@ -37,7 +37,7 @@ For use all GtkD feature you need to have the following libraries:
 > __Linux Users__: be sure to have the latest 3.x GTK+ libraries installed!
 
  - ### Debian, Ubuntu, LinuxMint, etc:
-   [APT repository for D](https://code.google.com/p/d-apt/wiki/APT_Repository#APT_repository_for_D)
+   [APT repository for D](http://d-apt.sourceforge.net/)
 
    [[Manually setting up a GDC tool chain on Debian Testing]]
 
