@@ -1,6 +1,6 @@
 ## Building library
 
-1. Download newest GTK+ runtime installer from [here](https://github.com/gtkd-developers/GtkD/downloads)
+1. Download newest GTK+ runtime installer from [here](http://gtkd.org/download.html)
 
 2. Download GtkD sources from [here](https://github.com/gtkd-developers/GtkD/zipball/master)
 
