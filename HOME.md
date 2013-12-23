@@ -10,15 +10,15 @@ library which is highly usable, rich and cross-platform Graphical User Interface
  - Wraps GStreamer 1.x API
  - Open GL support is back.
 
-### Latest Release is 2.3.0 (2013-10-06)
+### Latest Release is 2.3.1 (2013-11-19)
 
-The tenth release of GtkD for DMD1/DMD2 is now available: 
-  [gtkD-2.3.0.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-2.3.0.zip)
+The eleventh release of GtkD for DMD1/DMD2 is now available: 
+  [gtkD-2.3.1.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-2.3.1.zip)
 
 ## Gtk 3 vs. Gtk 2
 
 The latest version linked above wraps Gtk3, if you need Gtk2 you can use the latest release from the Gtk2 branch. That is up to date with the last Gtk2 release, and will only receive bug fixes from now on:
-  [gtkD-1.7.2.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-1.7.3.zip)
+  [gtkD-1.7.3.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-1.7.3.zip)
 
 ## Dependencies
 
