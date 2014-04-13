@@ -7,7 +7,7 @@ library which is highly usable, rich and cross-platform Graphical User Interface
 ## Features
  - 64 bits Windows support
  - Wraps GTK+ 3.10 API
- - Wraps GStreamer 1.x API
+ - Wraps GStreamer 1.2 API
  - Open GL support is back.
 
 ### Latest Release is 2.3.2 (2014-04-13)
