@@ -12,7 +12,7 @@
 
 2. Open `sc.ini` in your editor
 
-3. Find `DFLAGS` key, and add at end of the line:
+3. Find `DFLAGS` key under the [Environment] section, and add at end of the line:
 
         "-I%@P%\..\..\src"
 
