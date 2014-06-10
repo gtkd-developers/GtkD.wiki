@@ -43,5 +43,7 @@
 3. Compile and link
 
         dmd hello.d -L+gtkd.lib
+          or, alternatively, assuming C:\D is where your D installation is:
+        dmd hello.d -IC:\D\dmd2\src -L C:\D\dmd2\windows\lib\gtkd.lib -L/SUBSYSTEM:WINDOWS
 
 4. If it built successfully, it shouldn't print any output. You can now run `hello.exe` to see the program.
