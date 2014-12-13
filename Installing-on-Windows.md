@@ -18,7 +18,7 @@
 
 4. Copy `GtkDExtractionDir\src` to `dmddir\src`
 
-5. Copy `GtkD.lib` to `dmddir\windows\lib`
+5. Copy `gtkd.lib` to `dmddir\windows\lib`
 
 # Testing Installation
 
