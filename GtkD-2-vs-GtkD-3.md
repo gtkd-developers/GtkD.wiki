@@ -22,7 +22,7 @@ Here is a list of (breaking) changes between GtkD 2.x and GtkD 3.x:
 * gio.GSettingsBackend removed because it's not present in the gir files.
 
 ### Gdk
-* The X11 functions are noe free functions to be used with UFCS.
+* The X11 functions are now free functions to be used with UFCS.
 
 ### Gtk
 * gtk.PageSetupUnixDialog removed because it's not present in the gir files.
