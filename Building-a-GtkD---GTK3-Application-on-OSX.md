@@ -1,3 +1,5 @@
+This is not intended to be a comprehensive guide, just a list of tips that should save debugging time.
+
 # Compiling GTK
 Follow the instructions on the [Gnome Wiki](https://wiki.gnome.org/Projects/GTK+/OSX/Building).
 Be sure to run `jhbuild build meta-gtk-osx-gtk3` as documented towards the bottom of the page.
