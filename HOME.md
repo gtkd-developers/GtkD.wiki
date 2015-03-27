@@ -5,20 +5,19 @@ __GtkD__ is object oriented D library which is binding of
 library which is highly usable, rich and cross-platform Graphical User Interface(GUI). Project is released under the LGPL license.
 
 ## Features
- - 64 bits Windows support
- - Wraps GTK+ 3.10 API
- - Wraps GStreamer 1.2 API
- - Open GL support is back.
+- Wraps GTK+ 3.16 API
+- Wraps GStreamer 1.4 API
+- New libvte binding.
 
-### Latest Release is 2.4.2 (2014-11-28)
+### Latest Release is 3.1.1 (2015-03-27)
 
 The eleventh release of GtkD for DMD2 is now available: 
-  [gtkD-2.4.2.zip](http://gtkd.org/Downloads/sources/GtkD-2.4.2.zip)
+  [gtkD-3.1.1.zip](http://gtkd.org/Downloads/sources/GtkD-3.1.1.zip)
 
 ## Gtk 3 vs. Gtk 2
 
 The latest version linked above wraps Gtk3, if you need Gtk2 you can use the latest release from the Gtk2 branch. That is up to date with the last Gtk2 release, and will only receive bug fixes from now on:
-  [gtkD-1.7.4.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-1.7.4.zip)
+  [gtkD-1.7.5.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-1.7.5.zip)
 
 ## Dependencies
 
