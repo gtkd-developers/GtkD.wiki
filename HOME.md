@@ -9,10 +9,10 @@ library which is highly usable, rich and cross-platform Graphical User Interface
 - Wraps GStreamer 1.4 API
 - New libvte binding.
 
-### Latest Release is 3.1.1 (2015-03-27)
+### Latest Release is 3.1.2 (2015-04-12)
 
 The eleventh release of GtkD for DMD2 is now available: 
-  [gtkD-3.1.1.zip](http://gtkd.org/Downloads/sources/GtkD-3.1.1.zip)
+  [gtkD-3.1.2.zip](http://gtkd.org/Downloads/sources/GtkD-3.1.2.zip)
 
 ## Gtk 3 vs. Gtk 2
 
