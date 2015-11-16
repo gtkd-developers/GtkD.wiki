@@ -14,11 +14,11 @@
 
 3. Find `DFLAGS` key under the [Environment] section, and add at end of the line:
 
-        "-I%@P%\..\..\src"
+        "-I%@P%\..\..\src\gtkd"
 
-4. Copy `GtkDExtractionDir\src` to `dmddir\src`
+4. Copy `GtkDExtractionDir\src` to `dmddir\src\gtkd`
 
-5. Copy `gtkd.lib` to `dmddir\windows\lib`
+5. Copy `gtkd.lib`, `gtkdgl.lib` and `gtkdsv.lib` to `dmddir\windows\lib` (if you build it with -m64, then put it on `dmddir\windows\lib64`)
 
 # Testing Installation
 
@@ -42,6 +42,10 @@
 
 3. Compile and link
 
-        dmd hello.d -L+gtkd.lib
+        dmd hello.d -Lgtkd.lib
+or
+
+        dmd hello.d -Lgtkd.lib -m64
 
 4. If it built successfully, it shouldn't print any output. You can now run `hello.exe` to see the program.
+
