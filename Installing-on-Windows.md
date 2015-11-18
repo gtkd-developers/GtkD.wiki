@@ -42,7 +42,7 @@
 
 3. Compile and link
 
-        dmd hello.d -Lgtkd.lib
+        dmd hello.d -L+gtkd.lib
 or
 
         dmd hello.d -Lgtkd.lib -m64
