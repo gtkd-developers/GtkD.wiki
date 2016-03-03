@@ -8,6 +8,8 @@
 
 # Installing library
 
+**Note**: Upgrading DMD on Windows results on a "unistall" of GtkD, being necesary to repeat this steps.
+
 1. Open directory where dmd.exe is installed, for example `C:\D\windows\bin\`
 
 2. Open `sc.ini` in your editor
@@ -17,6 +19,7 @@
         "-I%@P%\..\..\src\gtkd"
 
 4. Copy `GtkDExtractionDir\src` to `dmddir\src\gtkd`
+
 
 5. Copy `gtkd.lib`, `gtkdgl.lib` and `gtkdsv.lib` to `dmddir\windows\lib` (if you build it with -m64, then put it on `dmddir\windows\lib64`)
 
