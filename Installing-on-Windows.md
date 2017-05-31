@@ -1,10 +1,8 @@
 ## Building library
 
-1. Download newest GTK+ runtime installer from [here](http://gtkd.org/download.html)
+1. Download newest GTK+ runtime installer and GtkD source from [gtkd.org](http://gtkd.org/download.html)
 
-2. Download GtkD sources from [here](https://github.com/gtkd-developers/GtkD/zipball/master)
-
-3. Run the Build.d file with rdmd. `rdmd Build.d` (Build it with the -m64 flag if you want to build a 64 bits GtkD version. `rdmd -m64 Build.d`)
+2. Run the Build.d file with rdmd. `rdmd Build.d` (Build it with the -m64 flag if you want to build a 64 bits GtkD version. `rdmd -m64 Build.d`)
 
 # Installing library
 
@@ -21,7 +19,7 @@
 4. Copy `GtkDExtractionDir\src` to `dmddir\src\gtkd`
 
 
-5. Copy `gtkd.lib`, `gtkdgl.lib` and `gtkdsv.lib` to `dmddir\windows\lib` (if you build it with -m64, then put it on `dmddir\windows\lib64`)
+5. Copy `gtkd.lib`, and `gtkdsv.lib` to `dmddir\windows\lib` (if you build it with -m64, then put it on `dmddir\windows\lib64`)
 
 # Testing Installation
 
