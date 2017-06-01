@@ -41,10 +41,11 @@
             Main.run();
         }
 
-3. Compile and link
+3. Compile and link, 32bit:
 
         dmd hello.d -L+gtkd.lib
-or
+
+    or 64bit:
 
         dmd hello.d -Lgtkd.lib -m64
 
