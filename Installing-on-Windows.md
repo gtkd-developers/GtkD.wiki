@@ -16,7 +16,7 @@
 
         "-I%@P%\..\..\src\gtkd"
 
-4. Copy `GtkDExtractionDir\src` to `dmddir\src\gtkd`
+4. Copy `GtkDExtractionDir\generated\gtkd` to `dmddir\src\gtkd`
 
 
 5. Copy `gtkd.lib`, and `gtkdsv.lib` to `dmddir\windows\lib` (if you build it with -m64, then put it on `dmddir\windows\lib64`)
