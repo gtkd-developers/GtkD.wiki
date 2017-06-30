@@ -44,7 +44,7 @@ For use all GtkD feature you need to have the following libraries:
    Since [Fedora](http://fedoraproject.org/) 17 GtkD is in official repo, all you have to do is:
     
     ```bash
-yum install gtkd
+    yum install gtkd
     ```
  
  - ### Windows
