@@ -5,14 +5,14 @@ __GtkD__ is object oriented D library which is binding of
 library which is highly usable, rich and cross-platform Graphical User Interface(GUI). Project is released under the LGPL license.
 
 ## Features
-- Wraps GTK+ 3.16 API
-- Wraps GStreamer 1.4 API
-- New libvte binding.
+- Wraps GTK+ 3.22 API
+- Wraps GStreamer 1.12 API
+- Wraps libvte.
 
-### Latest Release is 3.1.2 (2015-04-12)
+### Latest Release is 3.6.5 (2017-05-30)
 
 The eleventh release of GtkD for DMD2 is now available: 
-  [gtkD-3.1.2.zip](http://gtkd.org/Downloads/sources/GtkD-3.1.2.zip)
+  [gtkD-3.6.5.zip](http://gtkd.org/Downloads/sources/GtkD-3.6.5.zip)
 
 ## Gtk 3 vs. Gtk 2
 
@@ -21,13 +21,12 @@ The latest version linked above wraps Gtk3, if you need Gtk2 you can use the lat
 
 ## Dependencies
 
-For use all GtkD feature you need to have the following libraries:
+To use all GtkD features you need to have the following libraries:
 
 - atk
 - gtk3
 - gdk-pixbuf2
 - pango
-- gtkglext3
 - gtksourceview3
 - gstreamer
 - gstreamer-plugins-base
@@ -54,7 +53,7 @@ For use all GtkD feature you need to have the following libraries:
 ### Notes:
 
 > __Windows Users__: Please use a GTK+ installer:
- [version 3.18 (32 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.18.3_32-bit.exe) or  [version 3.18 (64 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.18.3_64-bit.exe). (34MB)
+ [version 3.22 (32 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.22.4_32-bit.exe) or  [version 3.22 (64 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.22.4_64-bit.exe). (34MB)
 
 > __Mac OS X Users__: use the new OS X native GTK+ installer (beta) from 
 [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
