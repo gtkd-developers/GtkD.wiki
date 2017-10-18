@@ -9,15 +9,15 @@ library which is highly usable, rich and cross-platform Graphical User Interface
 - Wraps GStreamer 1.12 API
 - Wraps libvte.
 
-### Latest Release is 3.6.5 (2017-05-30)
+### Latest Release is 3.7.0 (2017-10-15)
 
-The eleventh release of GtkD for DMD2 is now available: 
-  [gtkD-3.6.5.zip](http://gtkd.org/Downloads/sources/GtkD-3.6.5.zip)
+The 27th release of GtkD for DMD2 is now available: 
+  [gtkD-3.7.0.zip](https://gtkd.org/Downloads/sources/GtkD-3.7.0.zip)
 
 ## Gtk 3 vs. Gtk 2
 
 The latest version linked above wraps Gtk3, if you need Gtk2 you can use the latest release from the Gtk2 branch. That is up to date with the last Gtk2 release, and will only receive bug fixes from now on:
-  [gtkD-1.7.5.zip](http://master.dl.sourceforge.net/project/gtkd-packages/sources/GtkD-1.7.5.zip)
+  [gtkD-1.7.8.zip](https://gtkd.org/Downloads/sources/GtkD-1.7.8.zip)
 
 ## Dependencies
 
@@ -53,7 +53,7 @@ To use all GtkD features you need to have the following libraries:
 ### Notes:
 
 > __Windows Users__: Please use a GTK+ installer:
- [version 3.22 (32 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.22.4_32-bit.exe) or  [version 3.22 (64 bits)](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.22.4_64-bit.exe). (34MB)
+ [version 3.22 (32 bits)](https://gtkd.org/Downloads/runtime/gtk3-runtime_3.22.24-1_32bit.exe) or  [version 3.22 (64 bits)](https://gtkd.org/Downloads/runtime/gtk3-runtime_3.22.24-1_64bit.exe). (34MB)
 
 > __Mac OS X Users__: use the new OS X native GTK+ installer (beta) from 
 [gtk-osx](http://gtk-osx.sourceforge.net/). See also [[Mac-OS-X-Notes]]. 
