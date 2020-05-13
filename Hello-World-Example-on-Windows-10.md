@@ -5,7 +5,7 @@
    ```
 	#!/usr/bin/env dub
 	/+ dub.sdl:
-		name "hello"
+		name "HelloWorld"
 		dependency "gtk-d" version="*"
 	+/
 	import gtk.MainWindow;
