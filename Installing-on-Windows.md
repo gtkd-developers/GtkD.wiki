@@ -6,7 +6,7 @@
 
 # Installing library
 
-**Note**: Upgrading DMD on Windows results on a "unistall" of GtkD, being necesary to repeat this steps.
+**Note**: Upgrading DMD on Windows results on a "uninstall" of GtkD, being necesary to repeat this steps.
 
 1. Open directory where dmd.exe is installed, for example `C:\D\windows\bin\`
 
